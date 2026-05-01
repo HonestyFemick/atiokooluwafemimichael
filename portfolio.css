@@ -1,0 +1,404 @@
+html {
+    scroll-behavior: smooth;
+}* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    padding: 0 10px;
+    font-family: 'Roboto', sans-serif;
+    color: white;
+    position: relative;
+    background: url('black-and-white-office-desk-desktop-i5qgtxi9v4hw81fv.jpg') center/cover no-repeat;
+    backdrop-filter: blur(10px);
+}
+
+/* DARK OVERLAY */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: -1;
+}
+
+/* CONTAINER */
+.container {
+    width: 80%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* TEXT */
+h1, h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #fff;
+}
+
+h3 {
+    margin: 20px 0 10px;
+    font-size: x-large;
+    font-weight: 900;
+}
+
+p, li {
+    color: #fff;
+}
+
+/* NAVIGATION */
+nav {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #6b6565;
+    padding: 10px 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+nav a:hover {
+    color: #FFD700;
+}
+
+/* SECTIONS */
+.section {
+    padding: 2rem 0;
+}
+
+/* ABOUT */
+.about-content {
+    display: flex;
+    align-items: center;
+    margin: 2rem 0;
+}
+
+.about-content img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+
+.about-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* SKILLS LIST */
+.project ul {
+    list-style-type: circle;
+    padding: 0;
+}
+
+.project li {
+    margin: 10px;
+}
+
+/* PROJECTS */
+.project {
+    background: #6b6565;
+    margin: 1rem 0;
+    padding: 1rem;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+}
+
+/* LIVE BUTTON */
+.live-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 24px;
+    background: #FFD700;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.live-btn:hover {
+    background: #fff;
+    transform: translateY(-3px);
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+/* CONTACT CARD */
+.contact-section {
+    padding: 60px 0;
+}
+
+.contact-title {
+    text-align: center;
+    margin-bottom: 25px;
+    animation: fadeDown 1s ease-in-out;
+}
+
+.contact-card {
+    max-width: 650px;
+    margin: auto;
+    background: rgba(0,0,0,0.6);
+    padding: 25px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.contact-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.contact-item:last-child {
+    border-bottom: none;
+}
+
+.contact-item span {
+    font-size: 0.9rem;
+    color: #bbb;
+    font-weight: bold;
+}
+
+.contact-item a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-item a:hover {
+    color: #FFD700;
+}
+
+/* WHATSAPP */
+.whatsapp-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.whatsapp-link img {
+    width: 20px;
+    height: 20px;
+}
+
+/* ONLINE INDICATOR */
+.online-indicator {
+    margin-top: 5px;
+    font-size: 0.85rem;
+    color: #25D366;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+}
+
+.online-indicator::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    background: #25D366;
+    border-radius: 50%;
+    margin-right: 6px;
+    animation: pulse 1.5s infinite;
+}
+
+/* CV BUTTON */
+.cv-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 22px;
+    background: #6b6565;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.cv-btn:hover {
+    background: #FFD700;
+    color: #000;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    background: #333;
+    color: white;
+}
+
+/* ANIMATIONS */
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.5); opacity: 0.5; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+    .container {
+        width: 90%;
+    }
+
+    .about-content {
+        gap: 20px;
+    }
+
+    nav a {
+        font-size: 1rem;
+        margin: 0 10px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* NAVIGATION */
+    nav {
+        position: static;
+        transform: none;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+
+    nav ul {
+        padding: 0;
+    }
+
+    nav li {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    nav a {
+        font-size: 0.95rem;
+    }
+
+    /* ABOUT SECTION */
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-content img {
+        width: 220px;
+        height: 220px;
+        margin: 0 0 15px 0;
+    }
+
+    /* PROJECTS */
+    .project {
+        padding: 15px;
+    }
+
+    /* CONTACT CARD */
+    .contact-card {
+        width: 95%;
+        padding: 20px;
+    }
+
+    /* GALLERY */
+    .gallery {
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 10px;
+    }
+
+    .gallery img {
+        height: 160px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    h1, h2 {
+        font-size: 1.4rem;
+    }
+
+    nav a {
+        font-size: 0.85rem;
+    }
+
+    .about-content img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .contact-item {
+        font-size: 0.9rem;
+    }
+
+    .live-btn,
+    .cv-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery img {
+        height: 200px;
+    }
+}
